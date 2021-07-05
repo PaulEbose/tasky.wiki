@@ -1,5 +1,3 @@
-# Commands
-
 add - Create a new todo
 
 completion - Generate the autocompletion script for the specified shell
