@@ -1,5 +1,3 @@
-# Installation
-
 Using go get:
 
 ```sh
